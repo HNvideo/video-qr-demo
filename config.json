@@ -1,0 +1,14 @@
+{
+  "pageTitle": "六条线路短视频",
+  "playText": "▶ 观看",
+  "downloadText": "↓ 下载",
+  "footerText": "",
+  "videos": [
+    { "name": "线路视频 1", "url": "" },
+    { "name": "线路视频 2", "url": "" },
+    { "name": "线路视频 3", "url": "" },
+    { "name": "线路视频 4", "url": "" },
+    { "name": "线路视频 5", "url": "" },
+    { "name": "线路视频 6", "url": "" }
+  ]
+}
