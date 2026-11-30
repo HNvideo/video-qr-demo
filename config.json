@@ -1,38 +1,38 @@
 {
   "pageTitle": "六条线路短视频",
   "playText": "▶ 观看",
-  "downloadText": "↓ 下载",
+  "downloadText": "下载",
   "footerText": "",
   "videos": [
     {
       "name": "线路视频 1",
-      "url": "",
-      "coverUrl": ""
+      "url": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/1ea731605001834830309247747/yPzZ9u2cyFQA.mp4",
+      "coverUrl": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/8fb703e95001834830396695950/A9oPFSDlgt8A.png"
     },
     {
       "name": "线路视频 2",
-      "url": "",
-      "coverUrl": ""
+      "url": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/1ea731605001834830309247747/yPzZ9u2cyFQA.mp4",
+      "coverUrl": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/8fb703e95001834830396695950/A9oPFSDlgt8A.png"
     },
     {
       "name": "线路视频 3",
-      "url": "",
-      "coverUrl": ""
+      "url": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/1ea731605001834830309247747/yPzZ9u2cyFQA.mp4",
+      "coverUrl": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/8fb703e95001834830396695950/A9oPFSDlgt8A.png"
     },
     {
       "name": "线路视频 4",
-      "url": "",
-      "coverUrl": ""
+      "url": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/1ea731605001834830309247747/yPzZ9u2cyFQA.mp4",
+      "coverUrl": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/8fb703e95001834830396695950/A9oPFSDlgt8A.png"
     },
     {
       "name": "线路视频 5",
-      "url": "",
-      "coverUrl": ""
+      "url": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/1ea731605001834830309247747/yPzZ9u2cyFQA.mp4",
+      "coverUrl": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/8fb703e95001834830396695950/A9oPFSDlgt8A.png"
     },
     {
       "name": "线路视频 6",
-      "url": "",
-      "coverUrl": ""
+      "url": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/1ea731605001834830309247747/yPzZ9u2cyFQA.mp4",
+      "coverUrl": "https://1545521226.vod-qcloud.com/aa508563vodcq1545521226/8fb703e95001834830396695950/A9oPFSDlgt8A.png"
     }
   ]
 }
