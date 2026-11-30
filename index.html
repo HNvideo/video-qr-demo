@@ -1,16 +1,59 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17695f"><title>六条线路短视频</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17695f">
+<title>六条线路短视频</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#17212b;font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.hero{padding:40px 20px;background:linear-gradient(120deg,#122b39,#17695f);color:#fff;text-align:center}.hero h1{font-size:clamp(30px,5vw,46px);margin:0}.wrap{max-width:1080px;margin:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;padding:24px 22px 42px}.card{background:#fff;border:1px solid #e6eaed;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #17212b0a}.cover{height:190px;background:linear-gradient(140deg,#173a48,#218276);position:relative;overflow:hidden;cursor:pointer}.cover img{display:none;width:100%;height:100%;object-fit:cover}.cover img.ready{display:block}.cover video{display:none;width:100%;height:100%;object-fit:contain;background:#0c171b}.cover.playing{cursor:default}.cover.playing video{display:block}.cover.playing img{display:none}.coverbutton{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 45%,#0005);border:0;color:white;font-size:54px;cursor:pointer;text-shadow:0 2px 10px #0008}.cover.playing .coverbutton{display:none}.body{padding:18px}.body h2{font-size:19px;margin:0 0 14px}.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:0;border-radius:9px;padding:10px 15px;text-decoration:none;font-size:14px;font-weight:650;cursor:pointer}.play{background:#17695f;color:white}.download{background:#edf3f1;color:#25554d}.share{background:#edf3f1;color:#25554d}.empty{text-align:center;color:#77858c;padding:50px 15px;grid-column:1/-1}.error{font-size:14px}.footer{text-align:center;padding:0 20px 30px;color:#84919a;font-size:12px}.notice{font-size:12px;color:#8b5e12;min-height:18px;margin-top:8px}
-</style></head>
-<body><header class="hero"><h1 id="pageTitle">六条线路短视频</h1></header><main class="wrap"><section id="videos" class="grid"><div class="empty">正在加载视频…</div></section><div class="footer" id="pageFooter"></div></main>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f7;color:#17212b;font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.hero{padding:36px 20px;background:linear-gradient(120deg,#122b39,#17695f);color:#fff;text-align:center}
+.hero h1{font-size:clamp(30px,5vw,44px);margin:0;letter-spacing:.04em}
+.wrap{max-width:1160px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:20px;padding:26px 22px 38px}
+.card{background:#fff;border:1px solid #e1e8e9;border-radius:18px;overflow:hidden;box-shadow:0 7px 22px #17212b0b;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #17212b15}
+.cover{aspect-ratio:16/9;min-height:185px;background:linear-gradient(140deg,#173a48,#218276);position:relative;overflow:hidden;cursor:pointer}
+.cover img{display:none;width:100%;height:100%;object-fit:cover}
+.cover img.ready{display:block}
+.cover video{display:none;width:100%;height:100%;object-fit:contain;background:#0c171b}
+.cover.playing{cursor:default}
+.cover.playing video{display:block}
+.cover.playing img{display:none}
+.coverbutton{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,#00000005 40%,#0005);border:0;color:white;cursor:pointer}
+.coverbutton span{width:64px;height:64px;border:1px solid #ffffff85;border-radius:50%;display:grid;place-items:center;background:#ffffff32;backdrop-filter:blur(5px);font-size:29px;padding-left:4px;text-shadow:0 2px 8px #0005;transition:transform .2s ease,background .2s ease}
+.coverbutton:hover span{transform:scale(1.08);background:#ffffff55}
+.cover.playing .coverbutton{display:none}
+.body{min-height:68px;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.body h2{font-size:16px;font-weight:700;line-height:1.4;margin:0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.download{flex:none;background:#eaf2ef;color:#24584f;border-radius:9px;padding:9px 13px;text-decoration:none;font-size:14px;font-weight:700;transition:background .2s ease}
+.download:hover{background:#dcebe6}
+.notice{font-size:12px;color:#8b5e12;padding:0 15px 8px}
+.notice:empty{display:none}
+.empty{text-align:center;color:#77858c;padding:50px 15px;grid-column:1/-1}
+.error{font-size:14px}
+.footer{text-align:center;padding:0 20px 28px;color:#84919a;font-size:12px}
+@media(max-width:600px){.hero{padding:30px 16px}.grid{gap:15px;padding:18px 15px 30px}.cover{min-height:190px}.body{min-height:62px;padding:10px 13px}.coverbutton span{width:58px;height:58px}}
+@media(prefers-reduced-motion:reduce){.card,.coverbutton span{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><h1 id="pageTitle">六条线路短视频</h1></header>
+<main class="wrap">
+  <section id="videos" class="grid"><div class="empty">正在加载视频…</div></section>
+  <div class="footer" id="pageFooter"></div>
+</main>
 <script>
 function makeDownloadUrl(raw,name){try{const u=new URL(raw);u.searchParams.set('download_name',`${name||'video'}.mp4`);return u.href}catch{return raw}}
 function captureFirstFrame(source,img){const video=document.createElement('video');video.crossOrigin='anonymous';video.preload='metadata';video.muted=true;video.playsInline=true;let finished=false;const capture=()=>{if(finished||!video.videoWidth)return;try{const canvas=document.createElement('canvas'),scale=Math.min(1,960/video.videoWidth);canvas.width=Math.round(video.videoWidth*scale);canvas.height=Math.round(video.videoHeight*scale);canvas.getContext('2d').drawImage(video,0,0,canvas.width,canvas.height);img.src=canvas.toDataURL('image/jpeg',.82);img.classList.add('ready');finished=true;video.removeAttribute('src');video.load()}catch{finished=true}};video.addEventListener('loadedmetadata',()=>{try{video.currentTime=Math.min(.08,(video.duration||1)/50)}catch{capture()}},{once:true});video.addEventListener('seeked',capture,{once:true});video.addEventListener('loadeddata',()=>{if(video.currentTime===0)capture()},{once:true});video.addEventListener('error',()=>{finished=true},{once:true});video.src=source;video.load()}
 function setHashForCard(id){history.replaceState(null,'',`${location.pathname}${location.search}#${id}`)}
-async function shareVideo(item,id,notice){const url=new URL(location.href);url.hash=id;const shareData={title:item.name||'线路短视频',text:`分享视频：${item.name||'线路短视频'}`,url:url.href};if(/MicroMessenger/i.test(navigator.userAgent)){history.replaceState(null,'',url.pathname+url.search+url.hash);notice.textContent='已定位到本视频。请点微信右上角「…」，再选择“转发给朋友”或“分享到朋友圈”。';return}try{if(navigator.share&&(!navigator.canShare||navigator.canShare(shareData))){await navigator.share(shareData);return}if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url.href);notice.textContent='视频链接已复制，可以粘贴分享。';return}window.prompt('复制此视频链接进行分享：',url.href)}catch(e){if(e.name!=='AbortError')notice.textContent='分享未完成，请重试。'}}
-async function loadProject(){const root=document.getElementById('videos');try{const response=await fetch('./config.json',{cache:'no-store'});if(!response.ok)throw new Error('config');const config=await response.json();document.title=config.pageTitle||'视频列表';document.getElementById('pageTitle').textContent=config.pageTitle||'视频列表';document.getElementById('pageFooter').textContent=config.footerText||'';root.replaceChildren();const videos=Array.isArray(config.videos)?config.videos:[];videos.forEach((item,i)=>{if(!item.name&&!item.url)return;const id=`video-${i+1}`;const card=document.createElement('article');card.className='card';card.id=id;card.innerHTML='<div class="cover"><img alt=""><video controls playsinline preload="none"></video><button class="coverbutton" type="button" aria-label="播放视频">▶</button></div><div class="body"><h2></h2><div class="actions"><a class="btn download"></a><button class="btn share" type="button"></button></div><div class="notice" aria-live="polite"></div></div>';card.querySelector('h2').textContent=item.name||`视频 ${i+1}`;const cover=card.querySelector('.cover'),img=card.querySelector('img'),player=card.querySelector('video'),coverButton=card.querySelector('.coverbutton'),download=card.querySelector('.download'),share=card.querySelector('.share'),notice=card.querySelector('.notice');if(item.coverUrl){img.src=item.coverUrl;img.onload=()=>img.classList.add('ready');img.onerror=()=>{img.removeAttribute('src');if(item.url)captureFirstFrame(item.url,img)}}else if(item.url){captureFirstFrame(item.url,img)}if(/^https:\/\//i.test(item.url||'')){player.src=item.url;coverButton.onclick=async()=>{cover.classList.add('playing');setHashForCard(id);try{await player.play()}catch{notice.textContent='请再点一次播放按钮开始播放。'}};player.onpause=()=>{if(player.ended)cover.classList.remove('playing')};player.onended=()=>cover.classList.remove('playing');download.textContent=config.downloadText||'↓ 下载';download.href=makeDownloadUrl(item.url,item.name);download.download=`${item.name||'视频'}.mp4`;download.target='_blank';download.rel='noopener';share.textContent='分享';share.onclick=()=>shareVideo(item,id,notice)}else{coverButton.disabled=true;coverButton.textContent='';download.textContent=config.downloadText||'↓ 下载';download.href='#';share.textContent='分享';share.disabled=true}root.appendChild(card)});if(!videos.some(v=>v.name||v.url)){root.innerHTML='<div class="empty">视频暂未发布</div>'}}catch{root.innerHTML='<div class="empty error">页面配置暂不可用，请稍后刷新。</div>'}}
+async function loadProject(){const root=document.getElementById('videos');let config;try{const response=await fetch('./config.json',{cache:'no-store'});if(!response.ok)throw new Error('config');config=await response.json()}catch{root.innerHTML='<div class="empty error">页面配置暂不可用，请稍后刷新。</div>';return}
+document.title=config.pageTitle||'视频列表';document.getElementById('pageTitle').textContent=config.pageTitle||'视频列表';document.getElementById('pageFooter').textContent=config.footerText||'';
+root.replaceChildren();const videos=Array.isArray(config.videos)?config.videos:[];videos.forEach((item,i)=>{if(!item.name&&!item.url)return;const id=`video-${i+1}`;const card=document.createElement('article');card.className='card';card.id=id;card.innerHTML='<div class="cover"><img alt="视频封面"><video controls playsinline preload="none"></video><button class="coverbutton" type="button" aria-label="播放视频"><span>▶</span></button></div><div class="body"><h2></h2><a class="download"></a></div><div class="notice" aria-live="polite"></div>';card.querySelector('h2').textContent=item.name||`视频 ${i+1}`;const cover=card.querySelector('.cover'),img=card.querySelector('img'),player=card.querySelector('video'),coverButton=card.querySelector('.coverbutton'),download=card.querySelector('.download'),notice=card.querySelector('.notice');if(item.coverUrl){img.src=item.coverUrl;img.onload=()=>img.classList.add('ready');img.onerror=()=>{img.removeAttribute('src');if(item.url)captureFirstFrame(item.url,img)}}else if(item.url){captureFirstFrame(item.url,img)}
+if(/^https:\/\//i.test(item.url||'')){player.src=item.url;coverButton.onclick=async()=>{cover.classList.add('playing');setHashForCard(id);try{await player.play()}catch{notice.textContent='请再点一次播放按钮开始播放。'}};player.addEventListener('ended',()=>{player.pause();try{player.currentTime=0}catch{}cover.classList.add('playing')});download.textContent=config.downloadText||'↓ 下载';download.href=makeDownloadUrl(item.url,item.name);download.download=`${item.name||'视频'}.mp4`;download.target='_blank';download.rel='noopener'}else{coverButton.disabled=true;coverButton.querySelector('span').textContent='';download.textContent=config.downloadText||'↓ 下载';download.href='#';download.setAttribute('aria-disabled','true')}
+root.appendChild(card)});if(!videos.some(v=>v.name||v.url))root.innerHTML='<div class="empty">视频暂未发布</div>'}
 loadProject();
-</script></body></html>
+</script>
+</body>
+</html>
